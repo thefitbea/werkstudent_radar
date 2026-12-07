@@ -10,6 +10,7 @@
   "gh:grover:8042949003",
   "gh:grover:8046300003",
   "gh:grover:8220803003",
+  "gh:grover:8226728003",
   "gh:teampicnic:6538067",
   "gh:teampicnic:7634099",
   "gh:teampicnic:8173279",
@@ -43,6 +44,8 @@
   "per:green-fusion:2888756",
   "per:green-fusion:2889625",
   "per:green-fusion:2894917",
+  "per:green-fusion:2923386",
+  "per:green-fusion:2923388",
   "per:swissbit:1843631",
   "per:swissbit:2560830",
   "per:swissbit:2562829",
@@ -70,6 +73,8 @@
   "sr:DreesSommerSE:744000162331969",
   "sr:DreesSommerSE:744000163697466",
   "sr:DreesSommerSE:744000164547534",
+  "sr:DreesSommerSE:744000165777310",
+  "sr:DreesSommerSE:744000165780579",
   "sr:Gerresheimer:744000035992755",
   "sr:Gerresheimer:744000159587299",
   "sr:Gerresheimer:744000161228674",
@@ -82,5 +87,7 @@
   "sr:Gerresheimer:744000162067089",
   "sr:Gerresheimer:744000162245114",
   "sr:Gerresheimer:744000162287760",
-  "sr:Gerresheimer:744000163884454"
+  "sr:Gerresheimer:744000163884454",
+  "sr:Gerresheimer:744000165678129",
+  "sr:Gerresheimer:744000165742836"
 ]

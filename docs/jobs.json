@@ -1,9 +1,34 @@
 {
-  "updated_at": "2026-12-06 15:54 UTC",
-  "total": 14,
+  "updated_at": "2026-12-07 20:05 UTC",
+  "total": 18,
   "jobs": [
     {
-      "id": "sr:Gerresheimer:744000162049961",
+      "id": "gh:grover:8226728003",
+      "company": "GROVER",
+      "title": "Procurement/Direct Buying Working Student (m/w/x)",
+      "location": "Berlin HQ",
+      "region": "Berlin/Potsdam",
+      "contract": "Werkstudent",
+      "score": 14,
+      "skills": [
+        "supply chain",
+        "order management",
+        "mes",
+        "data",
+        "process",
+        "english"
+      ],
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/grover/jobs/8226728003",
+      "snippet": "About Grover Founded in 2015, Grover enables consumers and businesses across Europe to subscribe to tech devices and comprehensive technology solutions - from individual smartphones, laptops, and wearables to full corporate device setups. The company offers ac",
+      "is_pflicht": false,
+      "requires_c1": false,
+      "mentions_en": true,
+      "requires_car": false,
+      "blacklist_hit": ""
+    },
+    {
+      "id": "sr:Gerresheimer:744000165678129",
       "company": "Gerresheimer",
       "title": "Werkstudent Backend-Entwicklung (m/w/d) – Digital Manufacturing & IIoT",
       "location": "Pfreimd, de",
@@ -18,7 +43,7 @@
         "prozess"
       ],
       "source": "SmartRecruiters",
-      "url": "https://jobs.smartrecruiters.com/Gerresheimer/744000162049961",
+      "url": "https://jobs.smartrecruiters.com/Gerresheimer/744000165678129",
       "snippet": "Gerresheimer ist als innovativer System- und Lösungsanbieter der globale Partner für die Pharma-, Biotech- und Kosmetikbranche. Die Gruppe bietet ein umfassendes Portfolio an Drug-Containment-Lösungen inklusive Verschlüsse und Zubehör, sowie Drug-Delivery-Syst",
       "is_pflicht": false,
       "requires_c1": false,
@@ -170,6 +195,28 @@
       "blacklist_hit": ""
     },
     {
+      "id": "sr:Gerresheimer:744000165742836",
+      "company": "Gerresheimer",
+      "title": "Werkstudent im Bereich Engineering & Innovation Center Molds – Fokus: Planning & Controlling (m/w/d)",
+      "location": "Wackersdorf, de",
+      "region": "Bavaria",
+      "contract": "Werkstudent",
+      "score": 5,
+      "skills": [
+        "erp",
+        "mes",
+        "prozess"
+      ],
+      "source": "SmartRecruiters",
+      "url": "https://jobs.smartrecruiters.com/Gerresheimer/744000165742836",
+      "snippet": "Gerresheimer ist als innovativer System- und Lösungsanbieter der globale Partner für die Pharma-, Biotech- und Kosmetikbranche. Die Gruppe bietet ein umfassendes Portfolio an Drug-Containment-Lösungen inklusive Verschlüsse und Zubehör, sowie Drug-Delivery-Syst",
+      "is_pflicht": false,
+      "requires_c1": false,
+      "mentions_en": false,
+      "requires_car": false,
+      "blacklist_hit": ""
+    },
+    {
       "id": "sr:Gerresheimer:744000162287760",
       "company": "Gerresheimer",
       "title": "Praktikum im Bereich des Werkzeugbaus zur Standortverfolgung von Werkzeugen und inbegriffenen Komponenten (m/w/d)",
@@ -297,6 +344,26 @@
       "blacklist_hit": ""
     },
     {
+      "id": "sr:DreesSommerSE:744000165780579",
+      "company": "Drees & Sommer SE",
+      "title": "Praktikant/Werkstudent (w/m/d) Baumanagement – Technische Gebäudeausrüstung",
+      "location": "Berlin, de",
+      "region": "Berlin/Potsdam",
+      "contract": "Werkstudent",
+      "score": 1,
+      "skills": [
+        "prozess"
+      ],
+      "source": "SmartRecruiters",
+      "url": "https://jobs.smartrecruiters.com/DreesSommerSE/744000165780579",
+      "snippet": "Wir stehen jeden Morgen dafür auf, eine lebenswerte Zukunft für nachfolgende Generationen zu schaffen. Je nach Projekt sind wir Berater, Umsetzer – oder beides – nachhaltiger, innovativer und wirtschaftlicher Lösungen für Immobilien, Industrie, Energie und Inf",
+      "is_pflicht": false,
+      "requires_c1": false,
+      "mentions_en": false,
+      "requires_car": false,
+      "blacklist_hit": ""
+    },
+    {
       "id": "sr:DreesSommerSE:744000164547534",
       "company": "Drees & Sommer SE",
       "title": "Werkstudent (w/m/d) Business Development & Account Management",
@@ -313,6 +380,24 @@
       "is_pflicht": false,
       "requires_c1": false,
       "mentions_en": true,
+      "requires_car": false,
+      "blacklist_hit": ""
+    },
+    {
+      "id": "sr:DreesSommerSE:744000165777310",
+      "company": "Drees & Sommer SE",
+      "title": "Praktikant/Werkstudent (w/m/d) Projektmanagement Hochbau",
+      "location": "Berlin, de",
+      "region": "Berlin/Potsdam",
+      "contract": "Werkstudent",
+      "score": 0,
+      "skills": [],
+      "source": "SmartRecruiters",
+      "url": "https://jobs.smartrecruiters.com/DreesSommerSE/744000165777310",
+      "snippet": "Wir stehen jeden Morgen dafür auf, eine lebenswerte Zukunft für nachfolgende Generationen zu schaffen. Je nach Projekt sind wir Berater, Umsetzer – oder beides – nachhaltiger, innovativer und wirtschaftlicher Lösungen für Immobilien, Industrie, Energie und Inf",
+      "is_pflicht": false,
+      "requires_c1": false,
+      "mentions_en": false,
       "requires_car": false,
       "blacklist_hit": ""
     }
