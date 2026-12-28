@@ -1,7 +1,33 @@
 {
-  "updated_at": "2026-12-27 13:50 UTC",
+  "updated_at": "2026-12-28 17:08 UTC",
   "total": 11,
   "jobs": [
+    {
+      "id": "sr:Gerresheimer:744000169088483",
+      "company": "Gerresheimer",
+      "title": "Werkstudent Einkauf – Digitalisierung & KI (m/w/d)",
+      "location": "Wackersdorf, de",
+      "region": "Bavaria",
+      "contract": "Werkstudent",
+      "score": 15,
+      "skills": [
+        "sap",
+        "power bi",
+        "erp",
+        "daten",
+        "automatisierung",
+        "prozess",
+        "englisch"
+      ],
+      "source": "SmartRecruiters",
+      "url": "https://jobs.smartrecruiters.com/Gerresheimer/744000169088483",
+      "snippet": "Gerresheimer ist als innovativer System- und Lösungsanbieter der globale Partner für die Pharma-, Biotech- und Kosmetikbranche. Die Gruppe bietet ein umfassendes Portfolio an pharmazeutischen Primärverpackungen, sowie Drug-Delivery-Systemen, Medizinprodukten u",
+      "is_pflicht": false,
+      "requires_c1": false,
+      "mentions_en": true,
+      "requires_car": false,
+      "blacklist_hit": ""
+    },
     {
       "id": "sr:Gerresheimer:744000168724494",
       "company": "Gerresheimer",
@@ -144,28 +170,6 @@
       "is_pflicht": true,
       "requires_c1": false,
       "mentions_en": true,
-      "requires_car": false,
-      "blacklist_hit": ""
-    },
-    {
-      "id": "sr:Gerresheimer:744000167862959",
-      "company": "Gerresheimer",
-      "title": "Werkstudent im Bereich Engineering & Innovation Center Molds – Fokus: Planning & Controlling (m/w/d)",
-      "location": "Wackersdorf, de",
-      "region": "Bavaria",
-      "contract": "Werkstudent",
-      "score": 5,
-      "skills": [
-        "erp",
-        "mes",
-        "prozess"
-      ],
-      "source": "SmartRecruiters",
-      "url": "https://jobs.smartrecruiters.com/Gerresheimer/744000167862959",
-      "snippet": "Gerresheimer ist als innovativer System- und Lösungsanbieter der globale Partner für die Pharma-, Biotech- und Kosmetikbranche. Die Gruppe bietet ein umfassendes Portfolio an pharmazeutischen Primärverpackungen, sowie Drug-Delivery-Systemen, Medizinprodukten u",
-      "is_pflicht": false,
-      "requires_c1": false,
-      "mentions_en": false,
       "requires_car": false,
       "blacklist_hit": ""
     },
