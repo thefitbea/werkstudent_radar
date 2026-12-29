@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28 17:08 UTC",
-  "total": 11,
+  "updated_at": "2026-12-29 15:20 UTC",
+  "total": 10,
   "jobs": [
     {
       "id": "sr:Gerresheimer:744000169088483",
@@ -98,29 +98,6 @@
       "source": "SmartRecruiters",
       "url": "https://jobs.smartrecruiters.com/Gerresheimer/744000167465140",
       "snippet": "Gerresheimer ist als innovativer System- und Lösungsanbieter der globale Partner für die Pharma-, Biotech- und Kosmetikbranche. Die Gruppe bietet ein umfassendes Portfolio an pharmazeutischen Primärverpackungen, sowie Drug-Delivery-Systemen, Medizinprodukten u",
-      "is_pflicht": true,
-      "requires_c1": false,
-      "mentions_en": true,
-      "requires_car": false,
-      "blacklist_hit": ""
-    },
-    {
-      "id": "sr:Gerresheimer:744000161229739",
-      "company": "Gerresheimer",
-      "title": "Praktikum im Bereich Quality Laboratory Functional Testing (m/w/d)",
-      "location": "Wackersdorf, de",
-      "region": "Bavaria",
-      "contract": "Praktikum / Intern",
-      "score": 7,
-      "skills": [
-        "erp",
-        "mes",
-        "daten",
-        "englisch"
-      ],
-      "source": "SmartRecruiters",
-      "url": "https://jobs.smartrecruiters.com/Gerresheimer/744000161229739",
-      "snippet": "Gerresheimer ist als innovativer System- und Lösungsanbieter der globale Partner für die Pharma-, Biotech- und Kosmetikbranche. Die Gruppe bietet ein umfassendes Portfolio an Drug-Containment-Lösungen inklusive Verschlüsse und Zubehör, sowie Drug-Delivery-Syst",
       "is_pflicht": true,
       "requires_c1": false,
       "mentions_en": true,
