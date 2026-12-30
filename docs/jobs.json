@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29 15:20 UTC",
-  "total": 10,
+  "updated_at": "2026-12-30 14:38 UTC",
+  "total": 9,
   "jobs": [
     {
       "id": "sr:Gerresheimer:744000169088483",
@@ -126,29 +126,6 @@
       "mentions_en": true,
       "requires_car": false,
       "blacklist_hit": "hr service"
-    },
-    {
-      "id": "sr:Gerresheimer:744000161229539",
-      "company": "Gerresheimer",
-      "title": "Praktikum - Entwicklung (m/w/d)",
-      "location": "Wackersdorf, de",
-      "region": "Bavaria",
-      "contract": "Praktikum / Intern",
-      "score": 6,
-      "skills": [
-        "erp",
-        "mes",
-        "prozess",
-        "englisch"
-      ],
-      "source": "SmartRecruiters",
-      "url": "https://jobs.smartrecruiters.com/Gerresheimer/744000161229539",
-      "snippet": "Gerresheimer ist als innovativer System- und Lösungsanbieter der globale Partner für die Pharma-, Biotech- und Kosmetikbranche. Die Gruppe bietet ein umfassendes Portfolio an Drug-Containment-Lösungen inklusive Verschlüsse und Zubehör, sowie Drug-Delivery-Syst",
-      "is_pflicht": true,
-      "requires_c1": false,
-      "mentions_en": true,
-      "requires_car": false,
-      "blacklist_hit": ""
     },
     {
       "id": "sr:Gerresheimer:744000162287760",
